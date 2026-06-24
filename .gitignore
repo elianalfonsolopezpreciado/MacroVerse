@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Simulation snapshots & exports produced by examples/runs
+/worlds/
+*.mvw
+*.mvw.json
+/exports/
+*.ppm
+*.png
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

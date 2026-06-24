@@ -1,0 +1,14 @@
+# Normalize line endings: text files are LF in the repo, checked out natively.
+* text=auto eol=lf
+
+# Explicitly treat these as text.
+*.rs    text eol=lf
+*.toml  text eol=lf
+*.lock  text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+
+# Binary artifacts (should never be committed, but be safe).
+*.ppm   binary
+*.png   binary
+*.mvw   binary
